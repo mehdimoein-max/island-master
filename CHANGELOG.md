@@ -1,5 +1,11 @@
 # Changelog
 
+## V10.0 Realistic Visual Edition (2026-12-30)
+- **Full-screen WebGL & 3D-rendered realistic island:** Replaced the static isometric SVG map with a full-screen animated WebGL ocean shader and realistic 3D-rendered island & building visuals (embedded offline as WebP, ~1.5 MB single file).
+- **Minimal full-screen HUD:** Introduced floating HUD, circular metric rings, bottom dock, interactive map pins, compact action cards, and a slide-over guide (responsive for desktop and mobile).
+- **In-game 3D asset credits:** Added CC BY 4.0 attribution list for the open Sketchfab 3D models inside the guide modal.
+- **Engine continuity:** Preserves the complete Island Master V10.0 portfolio simulation engine, balance, mid-turn auto-save, and exportable reports.
+
 ## V10.0 (2026-12-28)
 - **Mandatory deadlines enforced:** Late fulfillment of mandatory requirements no longer passes the mission victory gate and applies a fair score cap.
 - **Exact Phase 1 timing (36-month projects):** Airport unlocks Phase 1 at month 18 (mid-Year 2) and earns prorated Phase 1 revenue for the remaining 6 months of that year.

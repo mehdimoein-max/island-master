@@ -1,6 +1,6 @@
 <div align="center">
 
-# Island Master (V10.0) · PMPiran
+# Island Master (V10 · Realistic Edition) · PMPiran
 **An interactive educational simulation for Project Portfolio Management (PfMP)**
 
 [فارسی](README.fa.md) · [Play Online](https://mehdimoein-max.github.io/island-master/) · [Changelog](CHANGELOG.md)
@@ -11,7 +11,8 @@
 
 **Island Master** is a 4-year, single-file educational simulation designed for Project Portfolio Management (PfMP) workshops and self-study. Players manage a limited budget and annual construction capacity across an island, aligning projects with one of four strategic missions while navigating risk-weighted project challenges and annual macro events.
 
-- **100% self-contained & offline-ready:** HTML, CSS, JavaScript, isometric SVG map, and the embedded **Vazirmatn** font are all bundled into a single `index.html` file — no server, build step, or internet connection required.
+- **100% self-contained & offline-ready:** HTML, CSS, JavaScript, full-screen **WebGL animated ocean & realistic 3D-rendered island/buildings (embedded WebP)**, and the embedded **Vazirmatn** font are all bundled into a single `index.html` file (~1.5 MB) — no server, build step, or internet connection required.
+- **Minimal full-screen interface:** Floating HUD, circular metric rings, bottom construction dock, interactive map pins, and a slide-over guide keep the island front and center on both desktop and mobile.
 - **Interface language:** Currently **Persian (RTL)** with built-in Persian numeral formatting and deterministic scenario seeds for fair classroom competition.
 
 ## Core Portfolio Mechanics
@@ -45,4 +46,5 @@
 
 - **Maintainer:** Mehdi Moein · [PMPiran](https://pmpiran.com/) · [LinkedIn](https://www.linkedin.com/in/mehdi-moein/) · [Instagram](https://www.instagram.com/pmpiran/) · [Telegram](https://t.me/PMPclub)
 - **Font credit:** Embeds [Vazirmatn](https://github.com/rastikerdar/vazirmatn) by Saber Rastikerdar, licensed under the **SIL Open Font License 1.1 (OFL-1.1)**.
+- **3D visual assets credit:** Realistic island & building visuals are rendered and edited from open Sketchfab 3D models licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (full per-model creator credits are listed inside the in-game guide).
 - **Code license:** No open-source license has yet been assigned. Public visibility does not itself grant unrestricted reuse. Obtain maintainer approval until a license is chosen.
