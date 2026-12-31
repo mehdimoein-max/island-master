@@ -1,17 +1,27 @@
 <div align="center">
 
-# Island Master (V10 · Realistic Edition) · PMPiran
+# Island Master (V10.0) · PMPiran
 **An interactive educational simulation for Project Portfolio Management (PfMP)**
 
-[فارسی](README.fa.md) · [Play Online](https://mehdimoein-max.github.io/island-master/) · [Changelog](CHANGELOG.md)
+[فارسی](README.fa.md) · [Realistic Edition](https://mehdimoein-max.github.io/island-master/) · [Clash Edition](https://mehdimoein-max.github.io/island-master/clash.html) · [Lightweight Game Edition](https://mehdimoein-max.github.io/island-master/game.html) · [Changelog](CHANGELOG.md)
 
 </div>
+
+## Choose your visual edition
+
+All three editions run the **exact same Island Master V10.0 portfolio engine**, rules, balance, save/resume, and report exports — pick the visual style that fits your device and taste:
+
+| Edition | Link | Style & Highlights |
+| --- | --- | --- |
+| **Realistic Edition** *(default)* | [Play (`index.html`)](https://mehdimoein-max.github.io/island-master/) | Full-screen animated WebGL ocean with realistic 3D-rendered island and buildings (~1.5 MB, 100% offline). |
+| **Clash Edition** | [Play (`clash.html`)](https://mehdimoein-max.github.io/island-master/clash.html) | Stylized, vibrant Clash-inspired 3D-rendered island and buildings on a full-screen WebGL ocean (~2.8 MB, 100% offline). |
+| **Game Edition** *(lightweight)* | [Play (`game.html`)](https://mehdimoein-max.github.io/island-master/game.html) | Fast-loading, lightweight full-screen game edition (~0.88 MB, 100% offline) — ideal for older devices or low-bandwidth classrooms. |
 
 ## Overview
 
 **Island Master** is a 4-year, single-file educational simulation designed for Project Portfolio Management (PfMP) workshops and self-study. Players manage a limited budget and annual construction capacity across an island, aligning projects with one of four strategic missions while navigating risk-weighted project challenges and annual macro events.
 
-- **100% self-contained & offline-ready:** HTML, CSS, JavaScript, full-screen **WebGL animated ocean & realistic 3D-rendered island/buildings (embedded WebP)**, and the embedded **Vazirmatn** font are all bundled into a single `index.html` file (~1.5 MB) — no server, build step, or internet connection required.
+- **100% self-contained & offline-ready:** Every edition bundles HTML, CSS, JavaScript, graphics, and the embedded **Vazirmatn** font into a single standalone HTML file — no server, build step, or internet connection required.
 - **Minimal full-screen interface:** Floating HUD, circular metric rings, bottom construction dock, interactive map pins, and a slide-over guide keep the island front and center on both desktop and mobile.
 - **Interface language:** Currently **Persian (RTL)** with built-in Persian numeral formatting and deterministic scenario seeds for fair classroom competition.
 
@@ -31,12 +41,14 @@
 
 ## Run Locally & Deploy
 
-- **Play locally:** Open `index.html` directly in any modern browser.
+- **Play locally:** Download and open `index.html`, `clash.html`, or `game.html` directly in any modern browser.
 - **Host on GitHub Pages:** Push this repository to GitHub and enable **Settings → Pages → Deploy from branch (`main` / `root`)**.
 
 ## Repository Map
 
-- `index.html` — complete self-contained Island Master V10.0 simulation.
+- `index.html` — Island Master V10.0 · **Realistic Edition** (default entry).
+- `clash.html` — Island Master V10.0 · **Clash Edition**.
+- `game.html` — Island Master V10.0 · **Lightweight Game Edition**.
 - [README (English)](README.md) · [راهنمای فارسی](README.fa.md).
 - [Change history](CHANGELOG.md) · [تاریخچه تغییرات](CHANGELOG.fa.md).
 - [Prioritized roadmap](docs/ROADMAP.md) · [نقشه راه فارسی](docs/ROADMAP.fa.md).
@@ -46,5 +58,5 @@
 
 - **Maintainer:** Mehdi Moein · [PMPiran](https://pmpiran.com/) · [LinkedIn](https://www.linkedin.com/in/mehdi-moein/) · [Instagram](https://www.instagram.com/pmpiran/) · [Telegram](https://t.me/PMPclub)
 - **Font credit:** Embeds [Vazirmatn](https://github.com/rastikerdar/vazirmatn) by Saber Rastikerdar, licensed under the **SIL Open Font License 1.1 (OFL-1.1)**.
-- **3D visual assets credit:** Realistic island & building visuals are rendered and edited from open Sketchfab 3D models licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (full per-model creator credits are listed inside the in-game guide).
+- **3D visual assets credit:** Realistic and Clash editions render and edit open Sketchfab 3D models licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (full per-model creator credits are listed inside the in-game guide).
 - **Code license:** No open-source license has yet been assigned. Public visibility does not itself grant unrestricted reuse. Obtain maintainer approval until a license is chosen.
