@@ -1,6 +1,7 @@
 # Changelog
 
 ## V10.0 Multi-Edition Release (2026-12-31)
+- **Added Unified Edition Selector (`index.html`):** The main GitHub Pages URL now opens a fast, offline-ready launcher where players choose between Realistic (`real.html`), Clash (`clash.html`), and Lightweight Game (`game.html`), with automatic detection of shared `localStorage` saves.
 - **Added Clash Edition (`clash.html`):** Stylized Clash-inspired 3D-rendered island & buildings on the full-screen WebGL ocean (~2.8 MB, 100% offline, CC BY 4.0 Sketchfab assets).
 - **Added Lightweight Game Edition (`game.html`):** Fast-loading full-screen edition (~0.88 MB, 100% offline) ideal for older devices and low-bandwidth environments.
 - **Updated Bilingual Docs:** Added an edition selector table and direct GitHub Pages links for all three editions in `README.md` and `README.fa.md`.

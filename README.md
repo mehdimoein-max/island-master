@@ -3,7 +3,7 @@
 # Island Master (V10.0) · PMPiran
 **An interactive educational simulation for Project Portfolio Management (PfMP)**
 
-[فارسی](README.fa.md) · [Realistic Edition](https://mehdimoein-max.github.io/island-master/) · [Clash Edition](https://mehdimoein-max.github.io/island-master/clash.html) · [Lightweight Game Edition](https://mehdimoein-max.github.io/island-master/game.html) · [Changelog](CHANGELOG.md)
+[فارسی](README.fa.md) · [Start / Choose Edition](https://mehdimoein-max.github.io/island-master/) · [Realistic](https://mehdimoein-max.github.io/island-master/real.html) · [Clash](https://mehdimoein-max.github.io/island-master/clash.html) · [Game](https://mehdimoein-max.github.io/island-master/game.html) · [Changelog](CHANGELOG.md)
 
 </div>
 
@@ -13,7 +13,8 @@ All three editions run the **exact same Island Master V10.0 portfolio engine**, 
 
 | Edition | Link | Style & Highlights |
 | --- | --- | --- |
-| **Realistic Edition** *(default)* | [Play (`index.html`)](https://mehdimoein-max.github.io/island-master/) | Full-screen animated WebGL ocean with realistic 3D-rendered island and buildings (~1.5 MB, 100% offline). |
+| **Start / Edition Selector** | [Open (`index.html`)](https://mehdimoein-max.github.io/island-master/) | Clean landing page letting players choose between all three visual editions (with shared auto-save detection). |
+| **Realistic Edition** *(recommended)* | [Play (`real.html`)](https://mehdimoein-max.github.io/island-master/real.html) | Full-screen animated WebGL ocean with realistic 3D-rendered island and buildings (~1.5 MB, 100% offline). |
 | **Clash Edition** | [Play (`clash.html`)](https://mehdimoein-max.github.io/island-master/clash.html) | Stylized, vibrant Clash-inspired 3D-rendered island and buildings on a full-screen WebGL ocean (~2.8 MB, 100% offline). |
 | **Game Edition** *(lightweight)* | [Play (`game.html`)](https://mehdimoein-max.github.io/island-master/game.html) | Fast-loading, lightweight full-screen game edition (~0.88 MB, 100% offline) — ideal for older devices or low-bandwidth classrooms. |
 
@@ -41,12 +42,13 @@ All three editions run the **exact same Island Master V10.0 portfolio engine**, 
 
 ## Run Locally & Deploy
 
-- **Play locally:** Download and open `index.html`, `clash.html`, or `game.html` directly in any modern browser.
+- **Play locally:** Download and open `index.html` (selector) or launch `real.html`, `clash.html`, or `game.html` directly in any modern browser.
 - **Host on GitHub Pages:** Push this repository to GitHub and enable **Settings → Pages → Deploy from branch (`main` / `root`)**.
 
 ## Repository Map
 
-- `index.html` — Island Master V10.0 · **Realistic Edition** (default entry).
+- `index.html` — unified start & visual edition selector page.
+- `real.html` — Island Master V10.0 · **Realistic Edition**.
 - `clash.html` — Island Master V10.0 · **Clash Edition**.
 - `game.html` — Island Master V10.0 · **Lightweight Game Edition**.
 - [README (English)](README.md) · [راهنمای فارسی](README.fa.md).

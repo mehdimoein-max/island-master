@@ -5,7 +5,7 @@
 # فرمانروای جزیره (نسخه ۱۰.۰) · PMPiran
 **شبیه‌ساز آموزشی تعاملی مدیریت پورتفولیو (PfMP)**
 
-[English](README.md) · [طرح واقعی](https://mehdimoein-max.github.io/island-master/) · [طرح کلش](https://mehdimoein-max.github.io/island-master/clash.html) · [نسخه بازی (سبک)](https://mehdimoein-max.github.io/island-master/game.html) · [تاریخچه تغییرات](CHANGELOG.fa.md)
+[English](README.md) · [صفحه انتخاب نسخه](https://mehdimoein-max.github.io/island-master/) · [طرح واقعی](https://mehdimoein-max.github.io/island-master/real.html) · [طرح کلش](https://mehdimoein-max.github.io/island-master/clash.html) · [نسخه بازی (سبک)](https://mehdimoein-max.github.io/island-master/game.html) · [تاریخچه تغییرات](CHANGELOG.fa.md)
 
 </div>
 
@@ -15,7 +15,8 @@
 
 | نسخه | لینک اجرا | ویژگی ظاهری |
 | --- | --- | --- |
-| **طرح واقعی** *(پیش‌فرض)* | [اجرای آنلاین (`index.html`)](https://mehdimoein-max.github.io/island-master/) | اقیانوس زنده WebGL با نمای واقعی سه‌بعدی جزیره و سازه‌ها (حدود ۱٫۵ مگابایت، ۱۰۰٪ آفلاین). |
+| **صفحه انتخاب نسخه** *(ورودی اصلی)* | [ورود (`index.html`)](https://mehdimoein-max.github.io/island-master/) | صفحه‌ی شروع سریع برای انتخاب دلخواه بین هر سه ظاهر بازی (با نمایش وضعیت بازی ذخیره‌شده). |
+| **طرح واقعی** *(پیشنهادی)* | [اجرای آنلاین (`real.html`)](https://mehdimoein-max.github.io/island-master/real.html) | اقیانوس زنده WebGL با نمای واقعی سه‌بعدی جزیره و سازه‌ها (حدود ۱٫۵ مگابایت، ۱۰۰٪ آفلاین). |
 | **طرح کلش** | [اجرای آنلاین (`clash.html`)](https://mehdimoein-max.github.io/island-master/clash.html) | گرافیک فانتزی و پرانرژی الهام‌گرفته از سبک کلش روی اقیانوس زنده WebGL (حدود ۲٫۸ مگابایت، ۱۰۰٪ آفلاین). |
 | **نسخه بازی** *(سبک‌وزن)* | [اجرای آنلاین (`game.html`)](https://mehdimoein-max.github.io/island-master/game.html) | نسخه‌ی سبک و سریع تمام‌صفحه (حدود ۸۸۰ کیلوبایت، ۱۰۰٪ آفلاین) — مناسب برای اینترنت ضعیف یا سیستم‌های قدیمی‌تر. |
 
@@ -43,12 +44,13 @@
 
 ## اجرا و انتشار
 
-- **اجرای محلی:** کافی است هرکدام از فایل‌های `index.html`، `clash.html` یا `game.html` را مستقیم در مرورگر باز کنید.
+- **اجرای محلی:** کافی است فایل `index.html` (صفحه انتخاب) یا مستقیم هرکدام از فایل‌های `real.html`، `clash.html` یا `game.html` را در مرورگر باز کنید.
 - **انتشار روی GitHub Pages:** فایل‌ها را در مخزن گیت‌هاب قرار دهید و از مسیر **Settings → Pages** شاخه `main` و پوشه `/ (root)` را فعال کنید.
 
 ## نقشه مخزن
 
-- `index.html` — فرمانروای جزیره نسخه ۱۰.۰ · **طرح واقعی** (صفحه اصلی).
+- `index.html` — صفحه‌ی شروع و انتخاب نسخه دلخواه بازی.
+- `real.html` — فرمانروای جزیره نسخه ۱۰.۰ · **طرح واقعی**.
 - `clash.html` — فرمانروای جزیره نسخه ۱۰.۰ · **طرح کلش**.
 - `game.html` — فرمانروای جزیره نسخه ۱۰.۰ · **نسخه بازی (سبک)**.
 - [راهنمای فارسی](README.fa.md) · [English README](README.md).
